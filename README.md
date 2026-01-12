@@ -6,7 +6,11 @@
 
 ## Hi there 👋
 
-📩 **Email**: tungnguyen@i-soft.com.vn  
-🐙 **GitHub (Company / Team)**: https://github.com/quangtung-isoft  
+📩 **Work Email**: tungnguyen@i-soft.com.vn  
+📩 **Personal Email**: quangtung.work73@gmail.com  
+
+🐙 **GitHub (Team / Company)**: https://github.com/quangtung-isoft  
 🐙 **GitHub (Personal)**: https://github.com/nguyenquangtung  
+
+💼 **LinkedIn**: https://www.linkedin.com/in/tungnguyen73/  
 📺 **YouTube**: https://www.youtube.com/@tungquangnguyen731
